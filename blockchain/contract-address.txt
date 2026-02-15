@@ -1,0 +1,4 @@
+Contract deployed at: 0x206F4a02A578F36Bd599076431cF947B6B943087
+Network: Sepolia Testnet
+Deployment time: 2026-02-14T10:00:35.319Z
+Etherscan: https://sepolia.etherscan.io/address/0x206F4a02A578F36Bd599076431cF947B6B943087
